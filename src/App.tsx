@@ -1,33 +1,18 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import Perfiles from './assets/components/Perfiles'
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
+const App = () => {
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <Perfiles userName='@sam_cyber' profession='Fullstack Developer' completeModules={1} isActive />
+      <Perfiles userName='@alex_dev92' profession='Financial Analyst' completeModules={5} isActive />
+      <Perfiles userName='@mariah_fin' profession='Architect' completeModules={2} isActive />
+      <Perfiles userName='@lucas_arch' profession='Product Designer' completeModules={1} isActive />
+      <Perfiles userName='@sofia_ux' profession='Data Scientist' completeModules={1} isActive />
+      <Perfiles userName='@marcus_data' profession='Digital Marketing Specialist' completeModules={1} isActive />
+      <Perfiles userName='@elena_mkt' profession='Cloud Engineer' completeModules={2} isActive />
+      <Perfiles userName='@david_ops' profession='Cybersecurity Analyst' completeModules={3} isActive />
     </>
   )
 }

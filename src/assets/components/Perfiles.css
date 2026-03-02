@@ -1,0 +1,63 @@
+:root {
+  --primary-color: #6366f1; /* Un azul índigo más moderno */
+  --bg-card: rgba(255, 255, 255, 0.8);
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --success: #10b981;
+  --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.card-profile {
+  background-color: var(--bg-card);
+  backdrop-filter: blur(8px); /* Efecto cristal */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px; /* Bordes más suaves */
+  padding: 24px;
+  width: 300px;
+  text-align: center;
+  font-family: 'Inter', system-ui, sans-serif; /* Tipografía más limpia */
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin: 12px; /* Margen externo para que no se peguen */
+  display: inline-block; /* Asegura que el margen se aplique si no usas Flexbox */
+  vertical-align: top;
+}
+
+.card-profile:hover {
+  transform: translateY(-5px); /* Pequeña interacción al pasar el mouse */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.name {
+  color: var(--text-main);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.profession {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.tag-state {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ecfdf5; /* Fondo suave */
+  color: var(--success);   /* Texto fuerte para contraste */
+  padding: 4px 12px;
+  border-radius: 9999px; /* Botón tipo "pill" perfecto */
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 16px;
+  border: 1px solid var(--success);
+}
+.profile-container {
+    display: flex;
+    flex-wrap: wrap;    /* Permite que bajen a la siguiente línea si no caben */
+    gap: 24px;          /* Espacio uniforme entre tarjetas */
+    justify-content: center; /* Centra las tarjetas en la pantalla */
+    padding: 20px;
+}
